@@ -1,5 +1,7 @@
-# Ignore large audio files (to avoid GitHub's 100MB limit and keep repo light)
-*.mp3
+# Ignore specifically the large file that exceeds GitHub's 100MB limit
+*By_Marsel_Mihaylov*.mp3
+
+# Ignore other audio files (wav, ogg) but allow standard mp3s
 *.wav
 *.ogg
 *.flac
