@@ -1,0 +1,37 @@
+{
+    "title": "Romantic Punjabi",
+    "description": "Sweet love songs and rhythmic Punjabi romantic tracks.",
+    "cover": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=500",
+    "songs": [
+        {
+            "file": "BLISS - Akhil (DJJOhAL.Com).mp3",
+            "title": "Bliss",
+            "artist": "Akhil"
+        },
+        {
+            "file": "Haal Mitran Da - Jind (DJJOhAL.Com).mp3",
+            "title": "Haal Mitran Da",
+            "artist": "Jind"
+        },
+        {
+            "file": "Memories - SARRB (DJJOhAL.Com).mp3",
+            "title": "Memories",
+            "artist": "SARRB"
+        },
+        {
+            "file": "Tere to Bina - Gurman Maan (DJJOhAL.Com).mp3",
+            "title": "Tere To Bina",
+            "artist": "Gurman Maan"
+        },
+        {
+            "file": "SoundHelix-Song-7.mp3",
+            "title": "Dil Di Jaan",
+            "artist": "Diljit Dosanjh"
+        },
+        {
+            "file": "SoundHelix-Song-8.mp3",
+            "title": "Pyar Da Ehsaas",
+            "artist": "Amrinder Gill"
+        }
+    ]
+}

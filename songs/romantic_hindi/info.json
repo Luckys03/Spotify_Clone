@@ -1,0 +1,72 @@
+{
+    "title": "Romantic & Melodious Hindi",
+    "description": "Cozy love ballads, nostalgic hits, and beautiful acoustic melodies.",
+    "cover": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=500",
+    "songs": [
+        {
+            "file": "new songs/Tu Hai To Mujhe Phir Aur Kya Chahiye_320(PagalWorld.com.se).mp3",
+            "title": "Tu Hai To Mujhe Phir Aur Kya Chahiye",
+            "artist": "Arijit Singh"
+        },
+        {
+            "file": "new songs/Tu Mujhe Soch Kabhi_320(PaglaSongs).mp3",
+            "title": "Tu Mujhe Soch Kabhi",
+            "artist": "KK"
+        },
+        {
+            "file": "new songs/Tum Ho Pass Mere Sath Mere Ho Tum Yun_320(PagalWorld).mp3",
+            "title": "Tum Ho (Rockstar)",
+            "artist": "Mohit Chauhan"
+        },
+        {
+            "file": "new songs/Tum Meri Yaadon Mein Saath Ho_320(PagalWorld).mp3",
+            "title": "Tum Meri Yaadon Mein Saath Ho",
+            "artist": "Melodious Hindi"
+        },
+        {
+            "file": "new songs/Woh Lamhe Woh Baatein_320(PagalWorld.com.so).mp3",
+            "title": "Woh Lamhe Woh Baatein",
+            "artist": "Atif Aslam"
+        },
+        {
+            "file": "new songs/O Sanam O Sanam_320(PaglaSongs).mp3",
+            "title": "O Sanam",
+            "artist": "Lucky Ali"
+        },
+        {
+            "file": "new songs/Deewana.mp3",
+            "title": "Deewana Main Tera Deewana",
+            "artist": "Sonu Nigam"
+        },
+        {
+            "file": "new songs/Mujhe Peene Do - Darshan Raval.mp3",
+            "title": "Mujhe Peene Do",
+            "artist": "Darshan Raval"
+        },
+        {
+            "file": "new songs/Rabba Mehar Kari - Darshan Raval.mp3",
+            "title": "Rabba Mehar Kari",
+            "artist": "Darshan Raval"
+        },
+        {
+            "file": "new songs/Pal Pal Afusic (pagalall.com).mp3",
+            "title": "Pal Pal Dil Ke Paas",
+            "artist": "Arijit Singh"
+        },
+        {
+            "file": "new songs/Raat Raat Bhar Yaad Teri Aati Rahi_320(PagalWorld).mp3",
+            "title": "Raat Raat Bhar Yaad Teri",
+            "artist": "Romantic Hindi"
+        },
+        {
+            "file": "romantic_hindi/SoundHelix-Song-11.mp3",
+            "title": "Tere Bina",
+            "artist": "Arijit Singh"
+        },
+        {
+            "file": "romantic_hindi/SoundHelix-Song-12.mp3",
+            "title": "Dil Ke Paas",
+            "artist": "Shreya Ghoshal"
+        }
+    ]
+}

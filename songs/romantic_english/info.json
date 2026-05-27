@@ -1,0 +1,27 @@
+{
+    "title": "Romantic English",
+    "description": "Dreamy love anthems and sweeping acoustic melodies.",
+    "cover": "https://images.unsplash.com/photo-1518173946687-a4c8a383392e?q=80&w=500",
+    "songs": [
+        {
+            "file": "Jason_Chen_Joseph_Vincent_-_Best_Love_Song_(mp3.pm).mp3",
+            "title": "Best Love Song",
+            "artist": "Jason Chen & Joseph Vincent"
+        },
+        {
+            "file": "By_Marsel_Mihaylov_-_Best_Love_Songs_And_Greatest_Romantic_English_Acoustic_Love_Songs_Happiness_(mp3.pm).mp3",
+            "title": "Best Romantic Acoustic Hits",
+            "artist": "Marsel Mihaylov"
+        },
+        {
+            "file": "SoundHelix-Song-13.mp3",
+            "title": "Sunset Walk",
+            "artist": "Taylor Swift & Bruno Mars"
+        },
+        {
+            "file": "SoundHelix-Song-14.mp3",
+            "title": "Eternal Hearts",
+            "artist": "Ed Sheeran & Adele"
+        }
+    ]
+}

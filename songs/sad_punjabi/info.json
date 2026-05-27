@@ -1,0 +1,32 @@
+{
+    "title": "Sad Punjabi",
+    "description": "Heartfelt Punjabi melodies and emotional acoustic classical fusion.",
+    "cover": "https://images.unsplash.com/photo-1482862549707-f63cb32c5fd9?q=80&w=500",
+    "songs": [
+        {
+            "file": "Alone - Kamal Khan (DJJOhAL.Com).mp3",
+            "title": "Alone",
+            "artist": "Kamal Khan"
+        },
+        {
+            "file": "Badal Gya - Masha Ali (DJJOhAL.Com).mp3",
+            "title": "Badal Gya",
+            "artist": "Masha Ali"
+        },
+        {
+            "file": "Yaad Mutiyar Ho Gayi - Manmohan Waris (DJJOhAL.Com).mp3",
+            "title": "Yaad Mutiyar Ho Gayi",
+            "artist": "Manmohan Waris"
+        },
+        {
+            "file": "SoundHelix-Song-9.mp3",
+            "title": "Hanjuaan Di Kahani",
+            "artist": "B Praak"
+        },
+        {
+            "file": "SoundHelix-Song-10.mp3",
+            "title": "Birha Da Rog",
+            "artist": "Satinder Sartaaj"
+        }
+    ]
+}

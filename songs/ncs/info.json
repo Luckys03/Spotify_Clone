@@ -1,0 +1,17 @@
+{
+    "title": "NCS Electronic",
+    "description": "High energy electronic tracks from NoCopyrightSounds.",
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=500",
+    "songs": [
+        {
+            "file": "SoundHelix-Song-3.mp3",
+            "title": "Electro Pulse",
+            "artist": "NCS Electronic"
+        },
+        {
+            "file": "SoundHelix-Song-4.mp3",
+            "title": "Digital Waves",
+            "artist": "Synthwave Crew"
+        }
+    ]
+}

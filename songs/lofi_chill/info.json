@@ -1,0 +1,42 @@
+{
+    "title": "Lofi & Chill Vibes",
+    "description": "Chill beats, late-night lofi flips, and atmospheric study tracks.",
+    "cover": "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=500",
+    "songs": [
+        {
+            "file": "new songs/Tu Hi Meri Shab Hai Lofi Flip_320(PaglaSongs).mp3",
+            "title": "Tu Hi Meri Shab Hai (Lofi Flip)",
+            "artist": "Pritam & KK"
+        },
+        {
+            "file": "new songs/Paaro - Aditya Rikhari 320 Kbps.mp3",
+            "title": "Paaro",
+            "artist": "Aditya Rikhari"
+        },
+        {
+            "file": "new songs/Off Vilen 320 Kbps.mp3",
+            "title": "Off",
+            "artist": "Vilen"
+        },
+        {
+            "file": "new songs/the remedy for a broken heart (why am I so in love)_128- [PagalWorld.NL].mp3",
+            "title": "the remedy for a broken heart",
+            "artist": "XXXTENTACION"
+        },
+        {
+            "file": "new songs/Mujhe+Nahin+pata+Hai+Mujhse+Mat+Pucho+Na+full+Lyrics+Rap.mp3",
+            "title": "Mujhse Mat Pucho Na (Chill Rap)",
+            "artist": "Viral Meme Rap"
+        },
+        {
+            "file": "chill/SoundHelix-Song-1.mp3",
+            "title": "Morning Breeze",
+            "artist": "Chillout Lounge"
+        },
+        {
+            "file": "chill/SoundHelix-Song-2.mp3",
+            "title": "Soft Sunlight",
+            "artist": "Ambient Zen"
+        }
+    ]
+}

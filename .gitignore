@@ -1,0 +1,16 @@
+# Ignore large audio files (to avoid GitHub's 100MB limit and keep repo light)
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.m4a
+
+# Ignore system junk files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE files
+.vscode/
+.idea/
+.gemini/

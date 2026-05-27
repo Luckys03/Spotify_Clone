@@ -1,0 +1,17 @@
+{
+    "title": "Sad English",
+    "description": "Melancholic and atmospheric acoustic tracks for quiet nights.",
+    "cover": "https://images.unsplash.com/photo-1437419764061-2473afe69fc2?q=80&w=500",
+    "songs": [
+        {
+            "file": "SoundHelix-Song-5.mp3",
+            "title": "Fading Echoes",
+            "artist": "Lorde & Ed Sheeran"
+        },
+        {
+            "file": "SoundHelix-Song-6.mp3",
+            "title": "Raindrops on Glass",
+            "artist": "Billie Eilish"
+        }
+    ]
+}

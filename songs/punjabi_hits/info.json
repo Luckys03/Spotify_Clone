@@ -1,0 +1,77 @@
+{
+    "title": "Punjabi Hits & Hip-Hop",
+    "description": "High-octane Punjabi beats, modern hip-hop, and chartbusters.",
+    "cover": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=500",
+    "songs": [
+        {
+            "file": "new songs/We-Rollin-Shubh.mp3",
+            "title": "We Rollin",
+            "artist": "Shubh"
+        },
+        {
+            "file": "new songs/Satisfya Imran Khan.mp3",
+            "title": "Satisfya",
+            "artist": "Imran Khan"
+        },
+        {
+            "file": "new songs/Dil Lutiya - Feat Apachi Indian - Jazzy B.mp3",
+            "title": "Dil Lutiya",
+            "artist": "Jazzy B & Apachi Indian"
+        },
+        {
+            "file": "new songs/Players - Badshah.mp3",
+            "title": "Players",
+            "artist": "Badshah & Karan Aujla"
+        },
+        {
+            "file": "new songs/Waalian - Harnoor.mp3",
+            "title": "Waalian",
+            "artist": "Harnoor"
+        },
+        {
+            "file": "new songs/Khat Navjot Ahuja (pagalall.com).mp3",
+            "title": "Khat",
+            "artist": "Navjot Ahuja"
+        },
+        {
+            "file": "new songs/IJAZAT - HARSH NUSSI.mp3",
+            "title": "Ijazat",
+            "artist": "Harsh Nussi"
+        },
+        {
+            "file": "romantic_punjabi/BLISS - Akhil (DJJOhAL.Com).mp3",
+            "title": "Bliss",
+            "artist": "Akhil"
+        },
+        {
+            "file": "romantic_punjabi/Haal Mitran Da - Jind (DJJOhAL.Com).mp3",
+            "title": "Haal Mitran Da",
+            "artist": "Jind"
+        },
+        {
+            "file": "romantic_punjabi/Memories - SARRB (DJJOhAL.Com).mp3",
+            "title": "Memories",
+            "artist": "SARRB"
+        },
+        {
+            "file": "romantic_punjabi/Tere to Bina - Gurman Maan (DJJOhAL.Com).mp3",
+            "title": "Tere To Bina",
+            "artist": "Gurman Maan"
+        },
+        {
+            "file": "sad_punjabi/Alone - Kamal Khan (DJJOhAL.Com).mp3",
+            "title": "Alone",
+            "artist": "Kamal Khan"
+        },
+        {
+            "file": "sad_punjabi/Badal Gya - Masha Ali (DJJOhAL.Com).mp3",
+            "title": "Badal Gya",
+            "artist": "Masha Ali"
+        },
+        {
+            "file": "sad_punjabi/Yaad Mutiyar Ho Gayi - Manmohan Waris (DJJOhAL.Com).mp3",
+            "title": "Yaad Mutiyar Ho Gayi",
+            "artist": "Manmohan Waris"
+        }
+    ]
+}

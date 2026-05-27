@@ -1,0 +1,37 @@
+{
+    "title": "Classic Ghazals & Legends",
+    "description": "Timeless masterpieces from ghazal maestros and legendary singers.",
+    "cover": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?q=80&w=500",
+    "songs": [
+        {
+            "file": "new songs/Rafta Rafta Woh Meri Hasti Ka Saman (PenduJatt.Com.Se).mp3",
+            "title": "Rafta Rafta Woh Meri Hasti Ka Saman",
+            "artist": "Mehdi Hassan"
+        },
+        {
+            "file": "new songs/Rukh Se Parda (PenduJatt.Com.Se).mp3",
+            "title": "Rukh Se Parda",
+            "artist": "Mehdi Hassan"
+        },
+        {
+            "file": "new songs/_ghazal_mehdihassan_urdushayari_ghazals_256kbps.mp3",
+            "title": "Ranjish Hi Sahi",
+            "artist": "Mehdi Hassan"
+        },
+        {
+            "file": "new songs/_ghulamali_ghazal_48kbps.mp3",
+            "title": "Chupke Chupke Raat Din",
+            "artist": "Ghulam Ali"
+        },
+        {
+            "file": "new songs/Superhit_Gazal_Khamosh_Lab_Hai_Jhuki_Hai.mp3",
+            "title": "Khamosh Lab Hai Jhuki Hai Palken",
+            "artist": "Superhit Ghazal"
+        },
+        {
+            "file": "new songs/Waqt Se Din Aur Raat Mohammed Rafi 320 Kbps.mp3",
+            "title": "Waqt Se Din Aur Raat",
+            "artist": "Mohammed Rafi"
+        }
+    ]
+}
